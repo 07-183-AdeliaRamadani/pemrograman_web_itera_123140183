@@ -91,7 +91,7 @@ File `praktikum6.sqlite` adalah data uji lokal yang diabaikan Git. `set` hanya b
 
 ## Screenshot pengujian
 
-Screenshot asli dari terminal menunjukkan pengujian HTTP kedua kelompok endpoint menggunakan **SQLite sementara**, termasuk respons 200, 400, dan 404. Pengujian dengan PostgreSQL masih perlu dilakukan setelah PostgreSQL dipasang.
+Screenshot asli dari PowerShell menunjukkan pengujian HTTP kedua kelompok endpoint setelah migrasi dan pengisian data pada **PostgreSQL**. Seluruh operasi CRUD berhasil; respons 400 untuk data yang tidak lengkap dan 404 setelah data uji dihapus adalah hasil yang diharapkan.
 
 ![Hasil pengujian API Mahasiswa dan Matakuliah di terminal](screenshots/hasil-pengujian-api.png)
 
